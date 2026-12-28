@@ -1,0 +1,5 @@
+# Pin a Windows wheel-compatible PyYAML release for Python 3.13.
+PyYAML==6.0.2
+paddleocr==3.7.0
+PySide6-Essentials==6.9.3
+pywin32>=308; sys_platform == "win32"
